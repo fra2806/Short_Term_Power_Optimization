@@ -1,0 +1,1 @@
+I built a short-term power optimization model simulating Day Ahead and Intraday trading decisions for a power plant, including P&L comparison, flexibility management and probabilistic risk assessment.
